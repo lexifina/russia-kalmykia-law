@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:20:38Z",
+ "generated": "2026-12-07T06:17:13Z",
  "latest": {
   "pravo-kalmykia|russia/kalmykia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 661,
     "source_in_scope": 661
    },
-   "check_id": "ru-pravo-kalmykia-20261206T053620Z",
+   "check_id": "ru-pravo-kalmykia-20261207T053336Z",
    "commits": null,
    "corpus": "russia/kalmykia/acts",
    "error": null,
-   "finished": "2026-12-06T05:36:44Z",
+   "finished": "2026-12-07T05:34:02Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region08: 661 law-type documents listed (every page read); 661 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "661 law-type documents in block region08; newest published 2026-11-23",
    "source": "pravo-kalmykia",
-   "started": "2026-12-06T05:36:20Z",
+   "started": "2026-12-07T05:33:36Z",
    "unexplained": 0,
    "update": {
     "parts": []
