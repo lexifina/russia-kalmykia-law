@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:07:26Z",
+ "generated": "2026-12-13T15:07:59Z",
  "latest": {
   "pravo-kalmykia|russia/kalmykia/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kalmykia-20261212T150434Z",
+   "check_id": "ru-pravo-kalmykia-20261213T150439Z",
    "commits": null,
    "corpus": "russia/kalmykia/acts",
    "error": "RuntimeError: russia-kalmykia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:04:35Z",
+   "finished": "2026-12-13T15:04:41Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kalmykia",
-   "started": "2026-12-12T15:04:34Z",
+   "started": "2026-12-13T15:04:39Z",
    "unexplained": 0,
    "verify": null
   }
