@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Kalmykia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, Republic of Kalmykia: Official Internet Portal of Legal Information (region08): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Republic of Kalmykia: Official Internet Portal of Legal Information (region08): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-kalmykia-20261226t210946z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-kalmykia-20261223t080446z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-kalmykia-20261223t051052z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:04](checks/2026-12.md#ru-pravo-kalmykia-20261222t150448z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:04](checks/2026-12.md#ru-pravo-kalmykia-20261222t140455z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-kalmykia-20261222t130443z) | pravo-kalmykia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:25](checks/2026-11.md#ru-pravo-kalmykia-20261129t052528z) | pravo-kalmykia | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:32](checks/2026-11.md#ru-pravo-kalmykia-20261128t053231z) | pravo-kalmykia | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:23](checks/2026-11.md#ru-pravo-kalmykia-20261127t052332z) | pravo-kalmykia | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:28](checks/2026-11.md#ru-pravo-kalmykia-20261126t052810z) | pravo-kalmykia | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 05:31](checks/2026-11.md#ru-pravo-kalmykia-20261125t053125z) | pravo-kalmykia | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 13:39](checks/2026-11.md#ru-pravo-kalmykia-20261124t133922z) | pravo-kalmykia | 7 | 14 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-kalmykia-law/compare/375bcf48f83d...88a51111fa99) |
 
 ## Check it yourself
 
