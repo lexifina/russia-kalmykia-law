@@ -1,6 +1,6 @@
 # Republic of Kalmykia: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 9 versions, from 2026-03-02 (latest in force: 2026-11-23) · <http://publication.pravo.gov.ru/documents/block/region08>
+Законы 2026 · 10 versions, from 2026-03-02 (latest in force: 2026-12-25) · <http://publication.pravo.gov.ru/documents/block/region08>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -51,3 +51,19 @@
 | Закон № 155-VII-З | [155-vii-z.md](155-vii-z.md) | 1 | 2026-11-23 |
 | Закон № 156-VII-З | [156-vii-z.md](156-vii-z.md) | 1 | 2026-11-23 |
 | Закон № 157-VII-З | [157-vii-z.md](157-vii-z.md) | 1 | 2026-11-23 |
+| Закон № 158-VII-З | [158-vii-z.md](158-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 159-VII-З | [159-vii-z.md](159-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 160-VII-З | [160-vii-z.md](160-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 161-VII-З | [161-vii-z.md](161-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 162-VII-З | [162-vii-z.md](162-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 163-VII-З | [163-vii-z.md](163-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 164-VII-З | [164-vii-z.md](164-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 165-VII-З | [165-vii-z.md](165-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 166-VII-З | [166-vii-z.md](166-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 167-VII-З | [167-vii-z.md](167-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 168-VII-З | [168-vii-z.md](168-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 169-VII-З | [169-vii-z.md](169-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 170-VII-З | [170-vii-z.md](170-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 171-VII-З | [171-vii-z.md](171-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 172-VII-З | [172-vii-z.md](172-vii-z.md) | 1 | 2026-12-25 |
+| Закон № 173-VII-З | [173-vii-z.md](173-vii-z.md) | 1 | 2026-12-25 |
